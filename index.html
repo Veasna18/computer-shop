@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAMA COMPUTER | Online Store</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="./Images/MAMA.png">
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <img src="./Images/MAMA.png" alt="Logo">
+            <h1>Mama Computer</h1>
+        </div>
+
+        <div class="nav-container">
+            <a href="#" id="about-link">About Us</a>
+
+            <div class="language-selector">
+                <i class="fas fa-globe"></i>
+
+                <select id="lang-switch">
+                    <option value="en">English</option>
+                    <option value="km">ភាសាខ្មែរ</option>
+                </select>
+            </div>
+
+            <div class="cart">
+                <i class="fas fa-cart-shopping"></i>
+                <span>0</span>
+            </div>
+
+            <i class="fas fa-user icon-btn" id="user-icon"></i>
+        </div>
+    </header>
+
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#product">Products</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#footer">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Register -->
+    <div class="register" id="auth-box">
+        <div class="login-form">
+
+            <form>
+                <div class="text">
+                    <h2>Sign In</h2>
+                    <p>Welcome back, Friend!</p>
+                </div>
+
+                <label for="email-field">Email</label>
+                <input type="email" placeholder="Email" id="email-field" required>
+
+                <label for="pass-field">Password</label>
+
+                <div class="password-wrapper">
+                    <input type="password" placeholder="Password" id="pass-field" required>
+                    <i class="fas fa-eye" id="toggle-pass"></i>
+                </div>
+
+                <div class="form-options">
+                    <label>
+                        <input type="checkbox">
+                        <span>Remember</span>
+                    </label>
+
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Sign In
+                </button>
+
+                <p style="margin-top:15px; text-align:center;">
+                    <span>Don't have an account?</span>
+                    <a href="#">Sign Up</a>
+                </p>
+
+                <div class="bar">
+                    <span>OR</span>
+                </div>
+
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-google"></i>
+                    <i class="fa-brands fa-github"></i>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <div class="col-4 bg-light aceck-item">
+
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Mama Computer</h1>
+
+            <p>
+                Providing the best technology solutions in Cambodia.
+            </p>
+
+            <div class="hero-btns">
+                <a href="#product" class="btn-explore">Explore Products</a>
+                <a href="#product" class="btn-buy">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="products" id="product">
+        <h2 class="section-title">Latest Products</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="./Images/Samsung-Galaxy-Fit3 2024.jpg" alt="Samsung Galaxy Fit3">
+                <h3>Samsung Galaxy Fit3</h3>
+                <p class="price">$49.99</p>
+                <a href="#detail-1" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/Samsung-Galaxy-Watch7.jpg" alt="Samsung Galaxy Watch7">
+                <h3>Samsung Galaxy Watch 8</h3>
+                <p class="price">$299.00</p>
+                <a href="#detail-2" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/Samsung-Galaxy-Watch8.jpg" alt="Samsung Galaxy Fit3">
+                <h3>Samsung Galaxy Watch 8</h3>
+                <p class="price">$259.99</p>
+                <a href="#detail-3" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Titan 18Hx A2w.png" alt="Samsung Galaxy Watch7">
+                <h3>MSI Titan 18 HX A2W</h3>
+                <p class="price">$5,699.00</p>
+                <a href="#detail-4" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Titan 18Hx AI A2xw.png" alt="Samsung Galaxy Watch7">
+                <h3>MSI Titan 18 HX AI A2XW</h3>
+                <p class="price">$4,699.00</p>
+                <a href="#detail-5" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/Titan 18 HX Dragon Edition Norse Myth.png" alt="Samsung Galaxy Watch7">
+                <h3>Titan 18 HX Dragon Edition Norse Myth</h3>
+                <p class="price">$6,870.00</p>
+                <a href="#detail-6" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/Raider 18 Max HX A2W.png">
+                <h3>MSI Raider 18 Max HX A2W</h3>
+                <p class="price">$6,699.00</p>
+                <a href="#detail-7" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+            
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 A13UC-2067KH.png">
+                <h3>MSI Cyborg 15 A13UC-2067KH</h3>
+                <p class="price">$719.00</p>
+                <a href="#detail-8" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 A13UC-2440KH.png">
+                <h3>MSI Cyborg 15 A13UC-2440KH</h3>
+                <p class="price">$899.00</p>
+                <a href="#detail-9" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 A13VEK-2253KH.png">
+                <h3>MSI Cyborg 15 A13VEK-2253KH</h3>
+                <p class="price">$969.00</p>
+                <a href="#detail-10" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 A13VEK-1663KH​​.png">
+                <h3>MSI Cyborg 15 A13VEK-1663KH​​ & 2252KH</h3>
+                <p class="price">$1019.00</p>
+                <a href="#detail-11" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 B13WEKG .png">
+                <h3>MSI Cyborg 15 B13WEKG - 875KH & 621KHNN</h3>
+                <p class="price">$1079.00</p>
+                <a href="#detail-12" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Cyborg 15 B13WFKG.png">
+                <h3>MSI Cyborg 15 B13WFKG-620KH</h3>
+                <p class="price">$1129.00</p>
+                <a href="#detail-13" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/Cyborg 17 B13WEKG.png">
+                <h3>MSI Cyborg 17 B13WEKG-239KHNN & 257KH</h3>
+                <p class="price">$1,149.00</p>
+                <a href="#detail-14" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Katana 17 HX B14WFK-040KH.png">
+                <h3>MSI Katana 17 HX B14WFK-040KH</h3>
+                <p class="price">$1,499.00</p>
+                <a href="#detail-15" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Vector 16 HX AI A2XWHG-011KH.png">
+                <h3>MSI Vector 16 HX AI A2XWHG-011KH</h3>
+                <p class="price">$1,749.00</p>
+                <a href="#detail-16" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Vector A18 HX A9WHG-035KH.png">
+                <h3>MSI Vector A18 HX A9WHG-035KH</h3>
+                <p class="price">$2,349.00</p>
+                <a href="#detail-17" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Stealth18 HX AI A2XWHG-044KH.png">
+                <h3>MSI Stealth18 HX AI A2XWHG-044KH</h3>
+                <p class="price">$2,399.00</p>
+                <a href="#detail-18" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Vector 16 HX AI A2XWIG-027KH.png">
+                <h3>MSI Vector 16 HX AI A2XWIG-027KH</h3>
+                <p class="price">$2,499.00</p>
+                <a href="#detail-19" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+            <div class="product-card">
+                <img src="./Images/MSI Vector 17 HX AI A2XWJG-021KH.png">
+                <h3>MSI Vector 17 HX AI A2XWJG-021KH</h3>
+                <p class="price">$3,599.00</p>
+                <a href="#detail-20" class="btn-detail">
+                    View Details
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Detail 1 -->
+    <section id="detail-1" class="product-detail-page">
+        <a href="#product" class="btn-back">
+            <i class="fas fa-arrow-left"></i>
+            Back to Store
+        </a>
+
+        <div class="detail-content">
+            <div class="detail-img">
+                <img src="./Images/Samsung-Galaxy-Fit3 2024.jpg" alt="Samsung Galaxy Fit3">
+            </div>
+            <div class="detail-info">
+                <h1>Samsung Galaxy Fit3 (2024)</h1>
+                <p class="price">$49.99</p>
+                <p>
+                    Galaxy FIT 3 [2025, 40MM] 1.6" AMOLED Display | IP68 Water Resistant | 14 Days Battery Life | 100+ Watchfaces | 100+ Exercise Modes | International Model (Fast Charger Bundle, Black)
+                </p>
+                <br>
+                <button class="btn-buy">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Detail 2 -->
+    <section id="detail-2" class="product-detail-page">
+        <a href="#product" class="btn-back">
+            <i class="fas fa-arrow-left"></i>
+            Back to Store
+        </a>
+        <div class="detail-content">
+            <div class="detail-img">
+                <img src="./Images/Samsung-Galaxy-Watch7.jpg" alt="Samsung Galaxy Watch7">
+            </div>
+            <div class="detail-info">
+                <h1>Samsung Galaxy Watch7</h1>
+                <p class="price">$299.00</p>
+                <p>
+                    Galaxy Watch 7 40mm Bluetooth AI Smartwatch w/Energy Score, Wellness Tips, Heart Rate Tracking, Sleep Monitor, Fitness Tracker, 2024, Cream [US Version, 1Yr Manufacturer Warranty]    
+                </p>
+                <br>
+                <button class="btn-buy">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="detail-3" class="product-detail-page">
+        <a href="#product" class="btn-back">
+            <i class="fas fa-arrow-left"></i>
+            Back to Store
+        </a>
+        <div class="detail-content">
+            <div class="detail-img">
+                <img src="./Images/Samsung-Galaxy-Watch8.jpg" alt="Samsung Galaxy Watch7">
+            </div>
+            <div class="detail-info">
+                <h1>Samsung Galaxy Watch 8</h1>
+                <p class="price">$259.99 </p>
+                <p>
+                    Galaxy Watch 8 (2025) 40mm Bluetooth Smartwatch, Cushion Design, Fitness Tracker, Sleep Coaching, Running Coach, Energy Score, Heart Rate Tracking, Graphite [US Version, 2 Yr Warranty]
+                </p>
+                <br>
+                <button class="btn-buy">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+    </section>
+
+        <section id="detail-4" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Titan 18Hx A2w.png" alt="MSI Titan 18HX A2W">
+                </div>
+                <div class="detail-info">
+                    <h1>MSI Titan 18HX A2W</h1>
+                    <p class="price">$5699.00</p>
+                    <p class="description">
+                        The MSI Titan 18 HX A2W is an AI-ready flagship desktop-replacement
+                        gaming laptop built for gamers, creators, and professionals who demand
+                        uncompromising performance. Designed for high-performance AI applications,
+                        long gaming sessions, and intensive workloads, it delivers sustained
+                        performance, smooth immersive gameplay, and fast responsiveness.
+                    </p>
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor 290HX</li>
+                        <li><strong>Technology:</strong> OverBoost Total Power 270W</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5090 Laptop GPU 24GB GDDR7</li>
+                        <li><strong>Display:</strong> 18" 240Hz Mini-LED</li>
+                    </ul>
+                    <button class="btn-buy">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <section id="detail-5" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Titan 18Hx A2w.png" alt="MSI Titan 18HX A2W">
+                </div>
+                <div class="detail-info">
+                    <h1>MSI Titan 18HX AI A2W</h1>
+                    <p class="price">$4699.00</p>
+                    <p class="description">
+                        Standing proudly as a leader in gaming innovation, the Titan 18 HX AI has reached new heights, pushing the limits of performance with its top-tier, all-encompassing features. Its advanced cooling system delivers unmatched power, ensuring smooth performance even during the most demanding tasks. Encased in a strong yet lightweight magnesium-aluminum alloy chassis, this flagship device blends durability with portability, making it the top choice for gamers and creators aiming for excellence.
+                    </p>
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor 285HX</li>
+                        <li><strong>Technology:</strong> OverBoost Total Power 270W</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5090 Laptop GPU 24GB GDDR7</li>
+                        <li><strong>Display:</strong> 18" 4K Mini-LED 120Hz </li>
+                    </ul>
+                    <button class="btn-buy">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="detail-6" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/Titan 18 HX Dragon Edition Norse Myth.png" >
+                </div>
+                <div class="detail-info">
+                    <h1>MSI Titan 18 HX Dragon Edition Norse Myth</h1>
+                    <p class="price">$8,222.00</p>
+                    <p class="description">
+                        MSI's Titan 18 HX Dragon Edition Norse Myth redefines the standard for gaming laptops. Powered by the latest Intel® Core™ Ultra 9 processor 285HX and up to NVIDIA® GeForce RTX™ 5090 Laptop GPU, this limited-edition beast delivers unparalleled performance with a stunning Norse mythology-inspired design. Featuring intricate engravings and a dragon spirit plaque, it's more than just a high-performance laptop—it's a true collectible masterpiece. Built for those who demand legendary power and resilience, this Titan is ready to conquer any challenge as your ultimate gaming powerhouse.
+                    </p>
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor 285HX</li>
+                        <li><strong>Technology:</strong> OverBoost Total Power 270W</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5090 Laptop GPU 24GB GDDR7</li>
+                        <li><strong>Display:</strong> 18" 4K Mini-LED 120Hz </li>
+                    </ul>
+                    <button class="btn-buy">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="detail-7" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/Raider 18 Max HX A2W.png" >
+                </div>
+                <div class="detail-info">
+                    <h1>MSI Raider 18 Max HX A2W</h1>
+                    <p class="price">$6,699.00</p>
+                    <p class="description">
+                       Raider 18 Max HX A2W is an AI Ready flagship desktop-replacement gaming laptop built for gamers who want a larger, more immersive screen for deep focus, expansive worlds, and long playing sessions also those who needs a personal AI agent. Its 18-inch display creates a broader gaming horizon with smooth, responsive gameplay, giving players more room to stay fully immersed in demanding titles. Finished in a bold black-and-red design with signature lighting, it delivers big-screen gaming presence with MSI’s refined character.
+                    
+                    </p>
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor 290HX Plus</li>
+                        <li><strong>Technology:</strong> OverBoost Total Power 270W</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5090 Laptop GPU 24GB GDDR7</li>
+                        <li><strong>Display:</strong> 18" 4K Mini-LED 120Hz </li>
+                    </ul>
+                    <button class="btn-buy">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </section>
+    
+        <!-- Detail 8 -->
+        <section id="detail-8" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 A13UC-2067KH.png" alt="MSI Cyborg 15 A13UC-2067KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 A13UC-2067KH</h1>
+                    <p class="price">$719.00</p>
+
+                    <p class="description">
+                        The MSI Cyborg 15 A13UC-2067KH is a lightweight gaming laptop
+                        designed for students, casual gamers, and creators who need
+                        reliable performance and futuristic styling.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i5-13420H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 3050 4GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 512GB NVMe SSD</li>
+                        <li><strong>Display:</strong> 15.6" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 9 -->
+        <section id="detail-9" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 A13UC-2440KH.png" alt="MSI Cyborg 15 A13UC-2440KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 A13UC-2440KH</h1>
+                    <p class="price">$899.00</p>
+
+                    <p class="description">
+                        Built for modern gaming and multitasking, the MSI Cyborg 15
+                        delivers powerful graphics performance and smooth visuals in
+                        a slim cyberpunk-inspired chassis.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 3050 6GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 15.6" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 10 -->
+        <section id="detail-10" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 A13VEK-2253KH.png" alt="MSI Cyborg 15 A13VEK-2253KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 A13VEK-2253KH</h1>
+                    <p class="price">$969.00</p>
+
+                    <p class="description">
+                        Experience fast-paced gaming with RTX 4050 graphics and a high
+                        refresh-rate display designed for esports and entertainment.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4050 6GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 512GB NVMe SSD</li>
+                        <li><strong>Display:</strong> 15.6" FHD 144Hz IPS</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 11 -->
+        <section id="detail-11" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 A13VEK-1663KH​​.png" alt="MSI Cyborg 15 A13VEK">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 A13VEK-1663KH & 2252KH</h1>
+                    <p class="price">$1019.00</p>
+
+                    <p class="description">
+                        Designed for gamers and creators, this Cyborg model combines
+                        powerful RTX graphics with advanced cooling and futuristic styling.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4050 6GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 15.6" 144Hz IPS</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 12 -->
+        <section id="detail-12" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 B13WEKG .png" alt="MSI Cyborg 15 B13WEKG">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 B13WEKG</h1>
+                    <p class="price">$1079.00</p>
+
+                    <p class="description">
+                        The MSI Cyborg 15 B13WEKG offers excellent gaming performance,
+                        AI-powered graphics acceleration, and immersive visuals for
+                        modern gamers.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4060 8GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 15.6" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 13 -->
+        <section id="detail-13" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Cyborg 15 B13WFKG.png" alt="MSI Cyborg 15 B13WFKG">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 15 B13WFKG-620KH</h1>
+                    <p class="price">$1129.00</p>
+
+                    <p class="description">
+                        Equipped with RTX 4060 graphics and high-speed DDR5 memory,
+                        this Cyborg series laptop delivers smooth gaming and efficient
+                        multitasking performance.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4060 8GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB SSD</li>
+                        <li><strong>Display:</strong> 15.6" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 14 -->
+        <section id="detail-14" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/Cyborg 17 B13WEKG.png" alt="MSI Cyborg 17 B13WEKG">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Cyborg 17 B13WEKG</h1>
+                    <p class="price">$1149.00</p>
+
+                    <p class="description">
+                        Featuring a larger 17-inch display, the MSI Cyborg 17 is built
+                        for immersive gaming, productivity, and entertainment.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-13620H</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4060 8GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 17.3" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 15 -->
+        <section id="detail-15" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Katana 17 HX B14WFK-040KH.png" alt="MSI Katana 17 HX B14WFK-040KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Katana 17 HX B14WFK-040KH</h1>
+                    <p class="price">$1,499.00</p>
+
+                    <p class="description">
+                        The MSI Katana 17 HX is designed for gamers who demand strong
+                        performance, smooth gameplay, and immersive visuals. Equipped
+                        with advanced cooling and RTX graphics, it delivers excellent
+                        gaming and multitasking experiences.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11</li>
+                        <li><strong>CPU:</strong> Intel® Core™ i7-14700HX</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 4060 8GB</li>
+                        <li><strong>RAM:</strong> 16GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 17.3" FHD 144Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 16 -->
+        <section id="detail-16" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Vector 16 HX AI A2XWHG-011KH.png" alt="MSI Vector 16 HX AI A2XWHG-011KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Vector 16 HX AI A2XWHG-011KH</h1>
+                    <p class="price">$1,749.00</p>
+
+                    <p class="description">
+                        Built for AI workloads, gaming, and professional content
+                        creation, the MSI Vector 16 HX AI combines cutting-edge
+                        hardware with advanced cooling for maximum productivity.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5070 Laptop GPU</li>
+                        <li><strong>RAM:</strong> 32GB DDR5</li>
+                        <li><strong>Storage:</strong> 1TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 16" QHD+ 240Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 17 -->
+        <section id="detail-17" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Vector A18 HX A9WHG-035KH.png" alt="MSI Vector A18 HX A9WHG-035KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Vector A18 HX A9WHG-035KH</h1>
+                    <p class="price">$2,349.00</p>
+
+                    <p class="description">
+                        The MSI Vector A18 HX delivers desktop-class gaming power with
+                        a massive immersive display, high-performance graphics, and
+                        AI-ready computing capabilities for creators and gamers.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> AMD Ryzen™ 9 Processor</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5080 Laptop GPU</li>
+                        <li><strong>RAM:</strong> 32GB DDR5</li>
+                        <li><strong>Storage:</strong> 2TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 18" QHD+ 240Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 18 -->
+        <section id="detail-18" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Stealth18 HX AI A2XWHG-044KH.png" alt="MSI Stealth18 HX AI A2XWHG-044KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Stealth 18 HX AI A2XWHG-044KH</h1>
+                    <p class="price">$2,399.00</p>
+
+                    <p class="description">
+                        Combining premium portability with flagship gaming performance,
+                        the MSI Stealth 18 HX AI is ideal for creators and gamers who
+                        need powerful AI-ready hardware in a sleek design.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5080 Laptop GPU</li>
+                        <li><strong>RAM:</strong> 32GB DDR5</li>
+                        <li><strong>Storage:</strong> 2TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 18" UHD+ Mini-LED 120Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 19 -->
+        <section id="detail-19" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Vector 16 HX AI A2XWIG-027KH.png" alt="MSI Vector 16 HX AI A2XWIG-027KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Vector 16 HX AI A2XWIG-027KH</h1>
+                    <p class="price">$2,499.00</p>
+
+                    <p class="description">
+                        The Vector 16 HX AI offers exceptional AI acceleration, gaming
+                        performance, and workstation-level productivity with advanced
+                        RTX graphics and ultra-fast display technology.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5080 Laptop GPU</li>
+                        <li><strong>RAM:</strong> 32GB DDR5</li>
+                        <li><strong>Storage:</strong> 2TB SSD</li>
+                        <li><strong>Display:</strong> 16" QHD+ 240Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detail 20 -->
+        <section id="detail-20" class="product-detail-page">
+            <a href="#product" class="btn-back">
+                <i class="fas fa-arrow-left"></i>
+                Back to Store
+            </a>
+
+            <div class="detail-content">
+                <div class="detail-img">
+                    <img src="./Images/MSI Vector 17 HX AI A2XWJG-021KH.png" alt="MSI Vector 17 HX AI A2XWJG-021KH">
+                </div>
+
+                <div class="detail-info">
+                    <h1>MSI Vector 17 HX AI A2XWJG-021KH</h1>
+                    <p class="price">$3,599.00</p>
+
+                    <p class="description">
+                        The MSI Vector 17 HX AI is a high-performance gaming and AI
+                        workstation laptop designed for enthusiasts, professionals,
+                        and creators who require top-tier performance.
+                    </p>
+
+                    <ul class="specs">
+                        <li><strong>OS:</strong> Windows 11 Pro</li>
+                        <li><strong>CPU:</strong> Intel® Core™ Ultra 9 Processor</li>
+                        <li><strong>GPU:</strong> GeForce RTX™ 5090 Laptop GPU</li>
+                        <li><strong>RAM:</strong> 64GB DDR5</li>
+                        <li><strong>Storage:</strong> 2TB NVMe SSD</li>
+                        <li><strong>Display:</strong> 17" QHD+ 240Hz</li>
+                    </ul>
+
+                    <button class="btn-buy">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+
+    <!-- About Us -->
+    <div class="aboutUs" id="about-box">
+        <div class="UserCard">
+            <img src="./Images/MyPicture.jpg" alt="My Picture">
+            <h2>OM VEASNA</h2>
+            <p>Web Design & Developer</p>
+            <div class="social-icons">
+                <a href="https://web.facebook.com/PUSNA07" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://t.me/OmVeasna181" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                <a href="mailto:omveasna17@mail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://github.com/Veasna18" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+        <div class="UserCard">
+            <img src="Images/photo_2026-05-22_10-25-21.jpg" alt="My Picture">
+            <h2>Sem Piset</h2>
+            <p>Group member</p>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+
+        <div class="UserCard">
+            <img src="Images/photo_2026-05-22_10-25-46.jpg" alt="My Picture">
+            <h2>Thoeung Solida</h2>
+            <p>Group member</p>
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>Mama Computer</h3>
+                <p>
+                    Your trusted partner for technology.
+                </p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about-box">About Us</a></li>
+                    <li><a href="#product">Products</a></li>
+                    <li><a href="#">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+85599311622">
+                        099 311 622
+                    </a>
+                </p>
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:omveasna17@mail.com">
+                        omveasna17@mail.com
+                    </a>
+                </p>
+                <p>
+                    <i class="fas fa-map-marker-alt"></i>
+                    Phnom Penh, Cambodia
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Mama Computer. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
